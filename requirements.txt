@@ -1,0 +1,6 @@
+rapidocr-onnxruntime>=1.4.0
+pillow>=10.0.0
+# PaddleOCR (optional, high accuracy for printed docs):
+# pip install paddlepaddle paddleocr
+# PDF support (optional):
+# pip install pymupdf
